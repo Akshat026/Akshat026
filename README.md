@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi there, I'm Akshat Rathore 👋</h1>
-  <p>akshatrathore26 · B.Tech Bioengineering, IIT Jodhpur · Class of 2028</p>
+  <p>akshatrathore26 · B.Tech Bioededengineering, IIT Jodhpur · Class of 2028</p>
 </div>
 
 ---
